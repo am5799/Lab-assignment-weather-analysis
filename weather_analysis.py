@@ -1,3 +1,5 @@
+# This project analyzes weekly temperature data using Python
+
 days = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
 temps = [38, 40, 39, 42, 41, 37, 36]
 
